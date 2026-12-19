@@ -2,6 +2,8 @@
 
 An interactive, scroll-driven explainer of how Bitcoin works, written for people with no technical background.
 
+**[View the live site](https://brightsgithub.github.io/bitcoin-explainer/)**
+
 Plain HTML, CSS and JavaScript. No build step and no backend, so it can be hosted as-is on GitHub Pages.
 
 ## Preview locally
